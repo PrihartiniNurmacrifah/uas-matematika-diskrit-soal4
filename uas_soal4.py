@@ -11,7 +11,7 @@ PV = np.array([400, 250, 100])
 NAMA = ["Cerah", "Berawan", "Hujan"]
 D, KAP, H_SIANG, H_MALAM = 350, 200, 1600, 1000
 S = range(0, KAP + 1, 50)
-T, N, SEED = 30, 10_000, 2026
+T, N, SEED = 30, 50_000, 2045
 
 
 def transisi(s, u, w2):
